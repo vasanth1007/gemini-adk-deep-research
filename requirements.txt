@@ -1,0 +1,27 @@
+# Google Agent Development Kit
+google-adk[vertexai]>=1.5.0
+
+# Keep all your existing domain + MCP deps:
+anyio==4.9.0
+arxiv==2.2.0
+beautifulsoup4==4.13.4
+chembl-webresource-client==0.10.9
+defusedxml==0.7.1
+feedparser==6.0.11
+fpdf==1.7.2
+httpx==0.28.1
+httpx-sse==0.4.0
+mcp==1.9.0
+pandas==2.2.3
+pydantic==2.11.4
+python-dateutil==2.9.0.post0
+python-dotenv==1.1.0
+pytrials==1.0.0
+reportlab==4.4.1
+sqlalchemy==2.0.41
+streamlit==1.45.1
+tavily-python==0.7.2
+tqdm==4.67.1
+typing-extensions==4.13.2
+wikipedia==1.4.0
+reportlab>=4.0.0
